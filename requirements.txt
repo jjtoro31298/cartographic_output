@@ -1,0 +1,6 @@
+# Run inside the Python 2.7 environment installed with ArcGIS Desktop (ArcMap) 10.x.
+# Ejecutar con el Python 2.7 que se instala con ArcGIS Desktop (ArcMap) 10.x.
+#
+# arcpy comes with ArcGIS Desktop / arcpy viene con ArcGIS Desktop (no pip).
+pandas
+xlwt        # required by pandas to write .xls files / requerido por pandas para escribir .xls
