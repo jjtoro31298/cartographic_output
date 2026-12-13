@@ -112,7 +112,6 @@ homoge_unicode = unicodedata.normalize('NFKD', u"{}".format(unicode_text_homoge)
 
 # titulo.text = u'AREAS HOMOGENEAS DE TIERRAS\r\n MUNICIPIO DE {} - {}\r\nAHT {}'.format(name_mpio, name_dpto, year).upper()
 titulo.text = u'\xc1REAS HOMOG\xc9NEAS DE TIERRAS\r\n MUNICIPIO DE {} - {}\r\nAHT {}'.format(name_mpio, name_dpto, year).upper()
-# titulo.text = u'{} {} DE TIERRAS\r\n MUNICIPIO DE {} - {}\r\nAHT 2024'.format(area_unicode, homoge_unicode,name_mpio, name_dpto).upper().('latin1')
 
 
 ######################Generar resumen de las áreas de cada clase de tierras##############################
@@ -166,7 +165,6 @@ ruta_save_datos_generados = arcpy.GetParameterAsText(4)
 
 # arcpy.AddMessage(u"\n\n{} - {}!\n".format(ruta_save_datos_generados, str(normalized_text_mpio)))
 ruta_save_excel = ruta_save_datos_generados + '/' + 'df_LEYENDA_{}.xls'.format(normalized_text_mpio)  #####################################
-# ruta_save_excel = "{}/df_LEYENDA_{}.xls".format(ruta_save_datos_generados, normalized_text_mpio.decode('latin1')) #####################################
 
 df_resumen.to_excel(ruta_save_excel, index=False)
 
@@ -174,8 +172,6 @@ mxd.saveACopy(ruta_save_datos_generados + '/' + "AHT_{}.mxd".format(normalized_t
 arcpy.RefreshActiveView()
 
 
-
-# del mxd
 
 
 
